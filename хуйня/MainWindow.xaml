@@ -1,0 +1,14 @@
+﻿<Window x:Class="хуйня.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:хуйня"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+        <Button Content="Кроссворд" Width="200" Height="40" Margin="5" Click="Crossword_Click"/>
+        <Button Content="Крот (3x3)" Width="200" Height="40" Margin="5" Click="Mole_Click"/>
+        <Button Content="Судоку" Width="200" Height="40" Margin="5" Click="Sudoku_Click"/>
+    </StackPanel>
+</Window>

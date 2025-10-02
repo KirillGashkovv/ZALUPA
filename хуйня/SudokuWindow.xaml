@@ -1,0 +1,57 @@
+﻿<Window x:Class="хуйня.SudokuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:хуйня"
+        mc:Ignorable="d"
+        Title="SudokuWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Судоку (заполните поле числами 1–9)"
+                   FontSize="22" FontWeight="Bold" Margin="0 0 0 10"/>
+
+        <!-- Хост для квадратного поля. На его SizeChanged делаем сетку квадратом. -->
+        <Grid Grid.Row="1" x:Name="BoardHost" SizeChanged="BoardHost_SizeChanged">
+            <Grid x:Name="SudokuGrid"
+                  HorizontalAlignment="Center"
+                  VerticalAlignment="Center">
+                <!-- 9 строк -->
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <!-- 9 колонок -->
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+            </Grid>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0 10 0 0">
+            <Button Content="Новая игра" Margin="5" Width="140" Click="NewGame_Click"/>
+            <Button Content="Проверить" Margin="5" Width="140" Click="Check_Click"/>
+            <Button Content="Меню" Margin="5" Width="140" Click="Back_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
